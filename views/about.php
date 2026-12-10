@@ -1,0 +1,1 @@
+<p class="eyebrow">О проекте</p><h1>О магазине</h1><section class="card"><h2><?= e($store) ?></h2><p><?= e($page['tagline']) ?></p><p>Учебный проект: единая точка входа, маршрутизатор, контроллеры и представления.</p><ul><?php foreach ($page['benefits'] as $benefit): ?><li><?= e($benefit) ?></li><?php endforeach; ?></ul></section>

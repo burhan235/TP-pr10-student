@@ -1,0 +1,8 @@
+﻿method;path;controller;action
+GET;/;HomeController;index
+GET;/catalog;CatalogController;index
+GET;/about;HomeController;about
+GET;/missing;ErrorController;notFound
+GET;/checkout;CheckoutController;index
+POST;/checkout;CheckoutController;submit
+GET;/checkout/success;CheckoutController;success

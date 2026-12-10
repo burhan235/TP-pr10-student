@@ -1,0 +1,2 @@
+<section class="hero"><div><p class="eyebrow">PHP · MVC · Практика 09</p><h1><?= e($store) ?></h1><p><?= e($page['tagline']) ?></p><a class="button" href="/catalog">Перейти в каталог</a></div><img src="/assets/shop-logo.svg" alt="Логотип учебного MVC-магазина"></section>
+<section><h2>Преимущества</h2><div class="grid"><?php foreach ($page['benefits'] as $i=>$benefit): ?><article class="card"><span class="eyebrow">0<?= e($i+1) ?></span><h3><?= e($benefit) ?></h3></article><?php endforeach; ?></div></section>
